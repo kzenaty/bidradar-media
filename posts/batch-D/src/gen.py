@@ -131,3 +131,16 @@ G3['84']=slide('dark',1080,'مساعد BidRadar','اسألوا المساعد ا
 '''<div style="display:flex;justify-content:flex-start"><div style="background:var(--blue-500);border-radius:18px;padding:12px 22px;font-size:24px;font-weight:500">كم منافسة طُرحت في مجالنا خلال آخر 30 يوماً؟</div></div>
 <div style="margin-top:16px;background:rgba(255,255,255,.06);border-radius:18px;padding:16px 22px;font-size:23px;line-height:1.6;color:var(--mist-100)"><span style="color:var(--sky-400);font-weight:700">بحثتُ في:</span> منافسات صيانة الشبكات وتشغيلها، آخر 30 يوماً.<br>ثم الجواب وقائمة المنافسات بروابطها.</div>''',None,top=200).replace('bottom:140px','bottom:130px')
 for k,v in G3.items(): open(f'html/{k}.html','w',encoding='utf-8').write(v)
+
+# ---- group 4
+G4={}
+G4['85']=slide('dark',1080,'ماذا أفعل اليوم؟','الجديد المناسب لكم','في أول اللوحة','وما يغلق قريباً، في لوحة يومية تبدأ بالأهم.',
+'<div class="dct">ماذا أفعل اليوم؟</div><div style="display:flex;gap:14px">'+col('يغلق قريباً',['صيانة الشبكات','تجديد رخص الحماية'],'','خلال 3 أيام')+col('جديد ومناسب جداً',['تشغيل مركز البيانات','إدارة الثغرات'],'','اليوم')+col('الأنسب هذا الأسبوع',['أمن السحابة','التعافي من الكوارث'],'','هذا الأسبوع')+'</div>',None,top=180).replace('bottom:140px','bottom:130px')
+prow=lambda t: f'<div class="row"><span><span class="blur" style="width:190px"></span><br><span style="font-size:22px">{t}</span></span><span class="chip c1">بيانات موثقة</span></div>'
+G4['86']=slide('light',1080,'جهات الاتصال','البحث عن جهات الاتصال،','بالذكاء الاصطناعي','للوصول إلى الأشخاص المناسبين في الشركات والجهات التي تستهدفونها.',
+'<div style="display:flex;justify-content:space-between;align-items:center"><div class="ct">جهات الاتصال</div><span class="blur" style="width:200px;height:26px"></span></div>'+prow('مدير المشتريات · إدارة المشتريات')+prow('مدير تقنية المعلومات · الإدارة التقنية'),None,top=170).replace('bottom:140px','bottom:120px')
+drow=lambda t: f'<div class="drow"><span><span class="dblur" style="width:200px"></span></span><span style="font-size:22px">{t}</span></div>'
+G4['90']=slide('dark',1080,'جهات الاتصال','قبل لقاء أعمال أو معرض','اعرفوا من ستقابلون','الشركات ومسؤولوها في BidRadar.',
+'<div class="dct">الشركات المشاركة في المعرض</div>'+drow('مدير المبيعات · مدير المشاريع')+drow('مدير الشراكات · مدير المشتريات')+drow('مدير تطوير الأعمال'),None,top=180).replace('bottom:140px','bottom:130px')
+G4['90']=G4['90'].replace('</style>','.h{font-size:68px}.h span{white-space:nowrap}</style>')
+for k,v in G4.items(): open(f'html/{k}.html','w',encoding='utf-8').write(v)
