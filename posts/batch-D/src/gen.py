@@ -120,7 +120,7 @@ for k,v in G.items(): open(f'html/{k}.html','w',encoding='utf-8').write(v)
 
 # ---- group 3
 G3={}
-G3['82']=slide('dark',1080,'رأيكم','زر واحد','يحسّن ما يصلكم','«مناسبة» أو «غير مناسبة»، والقرار لكم.',
+G3['82']=slide('dark',1080,'تفضيلات الملاءمة','رأيكم في المنافسة','يحسّن ما يصلكم','«مناسبة» أو «غير مناسبة»، والقرار لكم.',
 '''<div style="display:flex;justify-content:space-between;align-items:center"><div class="dtxt" style="font-weight:700">توريد تراخيص برمجيات مكتبية</div><span style="display:flex;gap:10px"><span class="chip" style="background:rgba(255,255,255,.08);color:#fff">مناسبة</span><span class="chip" style="background:var(--blue-500);color:#fff">غير مناسبة</span></span></div>
 <div style="margin-top:18px;border-top:1px solid rgba(77,163,255,.15);padding-top:16px;font-size:23px;line-height:1.6;color:var(--mist-100)"><span style="color:var(--sky-400);font-weight:700">اقتراح:</span> «توريد التراخيص وحده لا يناسبنا» · <span style="text-decoration:underline">عرض المنافسات التي بُني عليها</span></div>''',None,top=200).replace('bottom:140px','bottom:130px')
 rows=''.join(f'<div class="row"><span style="width:110px;font-weight:800;color:var(--ink-900)">{y}</span><span style="flex:1">{v}</span><span style="width:160px;text-align:left">{c}</span></div>' for y,v,c in [('2024','3.8 مليون ريال','5 متقدمين'),('2022','3.1 مليون ريال','4 متقدمين')])
