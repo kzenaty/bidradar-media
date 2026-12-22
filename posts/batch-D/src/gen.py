@@ -150,8 +150,8 @@ G5['87']=slide('light',1080,'جهات الاتصال','تتوسعون إلى م�
 vrow=lambda t: f'<div class="drow"><span><span class="dblur" style="width:180px"></span><br><span style="font-size:22px">{t}</span></span><span style="font-size:22px;color:var(--sky-400)">بريد وهاتف موثقان</span></div>'
 G5['88']=slide('dark',1080,'جهات الاتصال','بيانات تواصل موثقة','لفريق المبيعات','ليتواصل فريقكم مع الأشخاص المناسبين في الشركات التي يستهدفها.',
 '<div class="dct">بيانات التواصل</div>'+vrow('مدير تقنية المعلومات')+vrow('مدير المشتريات'),None,top=180).replace('bottom:140px','bottom:130px')
-G5['89']=slide('light',1080,'جهات الاتصال','تبيعون للقطاع الخاص؟','اعرفوا من يتولى المشتريات','في الشركات التي تستهدفونها، بالمسمى والإدارة.',
-'<div style="display:flex;justify-content:space-between;align-items:center"><div class="ct">المشتريات</div><span class="blur" style="width:200px;height:26px"></span></div>'+prow('مدير المشتريات · إدارة المشتريات')+prow('مسؤول العقود · إدارة المشتريات'),None,top=170).replace('bottom:140px','bottom:120px')
+G5['89']=slide('light',1080,'جهات الاتصال','تبيعون للقطاع الخاص؟','اعرفوا الأشخاص المناسبين','في الشركات التي تستهدفونها، بمسمياتهم وإداراتهم.',
+'<div style="display:flex;justify-content:space-between;align-items:center"><div class="ct">جهات الاتصال</div><span class="blur" style="width:200px;height:26px"></span></div>'+prow('مدير تقنية المعلومات · الإدارة التقنية')+prow('مدير العمليات · إدارة العمليات'),None,top=170).replace('bottom:140px','bottom:120px')
 for k,v in G5.items(): open(f'html/{k}.html','w',encoding='utf-8').write(v)
 for k in ('87','89'):
     G5[k]=G5[k].replace('top:170px','top:240px').replace('</style>','.h{font-size:66px}.h span,.h em{white-space:nowrap}</style>')
