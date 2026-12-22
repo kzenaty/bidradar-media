@@ -127,7 +127,7 @@ rows=''.join(f'<div class="row"><span style="width:110px;font-weight:800;color:v
 G3['83']=slide('light',1080,'منافسات تتكرر','منافسة أُعيد طرحها؟','BidRadar تميّزها لكم','ونسخها السابقة منذ 2022، بقيمتها وعدد المتقدمين.',
 f'''<div style="display:flex;justify-content:space-between;align-items:center"><div class="ct">صيانة أنظمة المراقبة الأمنية</div><span class="chip c3">أُعيد طرحها</span></div>
 <div style="display:flex;justify-content:space-between;align-items:center;margin-top:4px"><span class="note" style="font-size:21px">النسخ السابقة من هذه المنافسة</span><span class="note">أرقام للتوضيح</span></div>{rows}''',None,top=170).replace('bottom:140px','bottom:120px')
-G3['84']=slide('dark',1080,'المساعد','اسألوا المساعد،','واعرفوا عمّ بحث','من زر في أعلى كل صفحة.',
+G3['84']=slide('dark',1080,'مساعد BidRadar','اسألوا المساعد الذكي،','واعرفوا عمّ بحث','تجدونه في أعلى كل صفحة.',
 '''<div style="display:flex;justify-content:flex-start"><div style="background:var(--blue-500);border-radius:18px;padding:12px 22px;font-size:24px;font-weight:500">كم منافسة طُرحت في مجالنا خلال آخر 30 يوماً؟</div></div>
 <div style="margin-top:16px;background:rgba(255,255,255,.06);border-radius:18px;padding:16px 22px;font-size:23px;line-height:1.6;color:var(--mist-100)"><span style="color:var(--sky-400);font-weight:700">بحثتُ في:</span> منافسات صيانة الشبكات وتشغيلها، آخر 30 يوماً.<br>ثم الجواب وقائمة المنافسات بروابطها.</div>''',None,top=200).replace('bottom:140px','bottom:130px')
 for k,v in G3.items(): open(f'html/{k}.html','w',encoding='utf-8').write(v)
