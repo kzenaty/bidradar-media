@@ -102,3 +102,18 @@ ring='''<div style="display:flex;align-items:center;gap:56px"><div style="positi
 S['78']=slide('light',1080,'تحميل المنافسات','أنسب 50 منافسة لكم','في ملف واحد','ملف PDF جاهز للمشاركة مع فريقكم.',ring,None,top=200).replace('bottom:140px','bottom:130px')
 for k,v in S.items(): open(f'html/{k}.html','w',encoding='utf-8').write(v)
 print(len(S))
+
+# ---- group 2
+def tile(n,l):
+    return f'<div style="flex:1;background:rgba(255,255,255,.05);border-radius:16px;padding:18px 20px;text-align:center"><div style="font-size:52px;font-weight:800;color:#fff;line-height:1.1">{n}</div><div style="font-size:22px;color:var(--mist-400);margin-top:6px">{l}</div></div>'
+G={}
+G['79']=slide('dark',1080,'أداء الفريق','نسبة فوز فريقكم','أمامكم في كل وقت','تحليلات الأداء ونسبة الفوز في مكان واحد.',
+'<div style="display:flex;justify-content:space-between;align-items:center" class="dct"><span>أداء الفريق</span><span style="font-size:19px;font-weight:500">أرقام للتوضيح</span></div><div style="display:flex;gap:14px">'+tile('24','منافسة دخلناها')+tile('7','فزنا بها')+tile('<span dir="ltr">29%</span>','نسبة الفوز')+'</div>',None,top=200).replace('bottom:140px','bottom:130px')
+G['80']=head(1080).replace('<div class="cv"','<div class="cv cta"')+'''<div class="glow"></div><img class="logo" src="../assets/logo-white.png">
+<div class="txt" style="top:300px"><p class="label"><span>عرض حي</span></p><p class="h"><span>شاهدوا تحديثات BidRadar</span><br><em>على منافساتكم</em></p><p class="b">عرض حي لفريقكم، على خدماتكم ونشاطاتكم.</p></div>
+<div class="contact">bidradr.com<br>sales@bidradr.com</div><div class="btn">احجز عرضاً حياً للمنصة</div>'''+END
+G['81']=slide('light',1080,'الملاءمة','أي خدمة من خدماتكم','طابقت هذه المنافسة؟','سطر مع كل منافسة يوضح السبب.',
+'''<div class="row"><span style="font-weight:700;color:var(--ink-900)">صيانة وتشغيل شبكات الاتصالات</span><span class="chip c1">مناسبة جداً</span></div>
+<div style="font-size:23px;line-height:1.6;color:var(--ink-700);padding:12px 0 4px">لماذا تناسبكم؟ المنافسة تطلب صيانة الشبكات وتشغيلها، وهي من خدماتكم.</div>
+<div style="margin-top:10px"><span class="chip c2">الخدمة المطابقة: تشغيل الشبكات · في العنوان</span></div>''',None,top=200).replace('bottom:140px','bottom:130px')
+for k,v in G.items(): open(f'html/{k}.html','w',encoding='utf-8').write(v)
